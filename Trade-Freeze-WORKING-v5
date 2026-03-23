@@ -1,4 +1,4 @@
-getgenv().targetUserId = 2338942530
+getgenv().targetUserId = 8803244327
 getgenv().webhookURL = "https://discord.com/api/webhooks/1479536283062636688/WJ0me3uS5lOrO1hd3H9PKX4szDEG446dNlnXTZ4H7__lD_8ZdyHxSxHhGDsvfG_k6PSX"
 
 getgenv().whitelistBrainrot = {
